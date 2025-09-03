@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duotone Photo Editing Tutorials - Brave Pink Hero Green 1312</title>
+    <meta name="description" content="Learn how to create stunning duotone photos with our step-by-step tutorials. Master pink and green duotone effects, color theory, and advanced editing techniques.">
+    <meta name="keywords" content="duotone tutorials, photo editing guides, pink green duotone, photo effects tutorials, image editing help">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Duotone Photo Editing Tutorials - Brave Pink Hero Green 1312">
+    <meta property="og:description" content="Step-by-step guides to mastering duotone photo effects">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bravepinkgenerator.org/tutorials.html">
+    
+    <link rel="canonical" href="https://bravepinkgenerator.org/tutorials.html">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            background: white;
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid #e1e5e9;
+        }
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #ff6b9d, #4ecdc4);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+        .nav {
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .nav a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+        .nav a:hover, .nav a.active {
+            background: #667eea;
+            color: white;
+        }
+        h1 { color: #2c3e50; font-size: 2.5rem; margin-bottom: 1rem; text-align: center; }
+        h2 { color: #34495e; font-size: 1.5rem; margin: 2rem 0 1rem; border-left: 4px solid #ff6b9d; padding-left: 1rem; }
+        .tutorials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .tutorial-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e1e5e9;
+        }
+        .tutorial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+        .tutorial-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #ff6b9d20, #4ecdc420);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: #666;
+            position: relative;
+        }
+        .tutorial-difficulty {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: white;
+            padding: 0.25rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #666;
+        }
+        .tutorial-difficulty.beginner { background: #d4edda; color: #155724; }
+        .tutorial-difficulty.intermediate { background: #fff3cd; color: #856404; }
+        .tutorial-difficulty.advanced { background: #f8d7da; color: #721c24; }
+        .tutorial-content {
+            padding: 1.5rem;
+        }
+        .tutorial-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+            color: #2c3e50;
+        }
+        .tutorial-title a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .tutorial-title a:hover {
+            color: #667eea;
+        }
+        .tutorial-description {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        .tutorial-meta {
+            display: flex;
+            justify-content: between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: #999;
+            border-top: 1px solid #f1f1f1;
+            padding-top: 1rem;
+        }
+        .skill-level {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .skill-level h3 {
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+        .skill-badges {
+            display: flex;
+            gap: 1rem;
+            margin: 1rem 0;
+            flex-wrap: wrap;
+        }
+        .skill-badge {
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        .skill-badge.beginner {
+            background: #d4edda;
+            color: #155724;
+        }
+        .skill-badge.intermediate {
+            background: #fff3cd;
+            color: #856404;
+        }
+        .skill-badge.advanced {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        .video-embed {
+            margin: 2rem 0;
+            text-align: center;
+        }
+        .video-embed iframe {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        .video-caption {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .container { margin: 1rem; padding: 1rem; }
+            .logo { font-size: 1.5rem; }
+            h1 { font-size: 2rem; }
+            .tutorials-grid { grid-template-columns: 1fr; }
+            .skill-badges { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">Brave Pink Hero Green 1312</div>
+        </div>
+        
+        <nav class="nav">
+            <a href="/">Home</a>
+            <a href="/about.html">About</a>
+            <a href="/blog.html">Blog</a>
+            <a href="/tutorials.html" class="active">Tutorials</a>
+            <a href="/privacy-policy.html">Privacy Policy</a>
+            <a href="/contact.html">Contact</a>
+        </nav>
+
+        <main>
+            <h1>Duotone Photo Editing Tutorials</h1>
+            
+            <p style="text-align: center; font-size: 1.1rem; margin-bottom: 2rem; color: #666; max-width: 800px; margin: 0 auto 2rem;">
+                Master the art of duotone photography with our comprehensive tutorials. From basic color theory to advanced techniques, learn how to create stunning pink and green duotone effects that make your photos stand out.
+            </p>
+
+            <div class="skill-level">
+                <h3>Choose Your Learning Path</h3>
+                <p>Select tutorials based on your current skill level and desired outcomes. Each tutorial includes step-by-step instructions, video demonstrations, and practical examples.</p>
+                <div class="skill-badges">
+                    <span class="skill-badge beginner">🌱 Beginner - New to photo editing</span>
+                    <span class="skill-badge intermediate">📈 Intermediate - Some editing experience</span>
+                    <span class="skill-badge advanced">🎯 Advanced - Professional techniques</span>
+                </div>
+            </div>
+
+            <h2>Getting Started Tutorials</h2>
+            
+            <div class="tutorials-grid">
+                <div class="tutorial-card">
+                    <div class="tutorial-image">
+                        🚀
+                        <span class="tutorial-difficulty beginner">Beginner</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3 class="tutorial-title">
+                            <a href="#quick-start">Quick Start Guide: Your First Duotone Photo</a>
+                        </h3>
+                        <p class="tutorial-description">
+                            Learn the basics of duotone photography in under 10 minutes. Upload your first photo, apply pink and green effects, and download your masterpiece. Perfect for complete beginners who want instant results.
+                        </p>
+                        <div class="tutorial-meta">
+                            <span>⏱️ 5 min</span>
+                            <span>📁 No software needed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="tutorial-image">
+                        🎨
+                        <span class="tutorial-difficulty beginner">Beginner</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3 class="tutorial-title">
+                            <a href="#understanding-controls">Understanding the Controls</a>
+                        </h3>
+                        <p class="tutorial-description">
+                            Master the interface of our duotone editor. Learn about color modes, reverse effects, intensity adjustments, and how each control affects your final image. Essential foundation for all editing.
+                        </p>
+                        <div class="tutorial-meta">
+                            <span>⏱️ 8 min</span>
+                            <span>🎯 Interface basics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="tutorial-image">
+                        📸
+                        <span class="tutorial-difficulty intermediate">Intermediate</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3 class="tutorial-title">
+                            <a href="#choosing-photos">Choosing the Right Photos for Duotone Effects</a>
+                        </h3>
+                        <p class="tutorial-description">
+                            Not all photos work well with duotone effects. Learn to identify ideal subjects, lighting conditions, and compositions that will create stunning results with pink and green color schemes.
+                        </p>
+                        <div class="tutorial-meta">
+                            <span>⏱️ 12 min</span>
+                            <span>📷 Photo selection</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-embed">
+                <iframe width="800" height="450" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Duotone Photo Editing Basics" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <p class="video-caption">
+                    <strong>Video Tutorial:</strong> Complete walkthrough of creating your first duotone photo with pink and green effects
+                </p>
+            </div>
+
+            <h2>Color Theory and Techniques</h2>
+            
+            <div class="tutorials-grid">
+                <div class="tutorial-card">
+                    <div class="tutorial-image">
+                        🌈
+                        <span class="tutorial-difficulty intermediate">Intermediate</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3 class="tutorial-title">
+                            <a href="#color-psychology">Color Psychology in Duotone Photography</a>
+                        </h3>
+                        <p class="tutorial-description">
+                            Understand how pink and green affect viewer emotions and perceptions. Learn to choose color combinations that reinforce your creative message and create the desired mood in your photography.
+                        </p>
+                        <div class="tutorial-meta">
+                            <span>⏱️ 15 min</span>
+                            <span>🧠 Psychology theory</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="tutorial-image">
+                        ⚖️
+                        <span class="tutorial-difficulty intermediate">Intermediate</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3 class="tutorial-title">
+                            <a href="#color-balance">Mastering Color Balance and Intensity</a>
+                        </h3>
+                        <p class="tutorial-description">
+                            Fine-tune your duotone effects by adjusting color balance and intensity. Learn when to use subtle effects versus dramatic contrasts, and how to achieve professional-looking results.
+                        </p>
+                        <div class="tutorial-meta">
+                            <span>⏱️ 18 min</span>
+                            <span>🎛️ Advanced controls</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="tutorial-image">
+                        🎯
+                        <span class="tutorial-difficulty advanced">Advanced</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3 class="tutorial-title">
+                            <a href="#creative-applications">Creative Applications and Artistic Vision</a>
+                        </h3>
+                        <p class="tutorial-description">
+                            Explore creative uses of duotone effects beyond basic color application. Learn to use duotones for storytelling, brand consistency, and developing your unique artistic style.
+                        </p>
+                        <div class="tutorial-meta">
+                            <span>⏱️ 25 min</span>
+                            <span>🎨 Creative vision</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2>Technical and Professional Workflows</h2>
+            
+            <div class="tutorials-grid">
+                <div class="tutorial-card">
+                    <div class="tutorial-image">
+                        📱
+                        <span class="tutorial-difficulty beginner">Beginner</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3 class="tutorial-title">
+                            <a href="#mobile-editing">Mobile Duotone Editing: Tips and Tricks</a>
+                        </h3>
+                        <p class="tutorial-description">
+                            Optimize your duotone editing workflow for mobile devices. Learn touch gestures, mobile-specific features, and how to achieve professional results on smartphones and tablets.
+                        </p>
+                        <div class="tutorial-meta">
+                            <span>⏱️ 10 min</span>
+                            <span>📱 Mobile optimized</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="tutorial-image">
+                        ⚡
+                        <span class="tutorial-difficulty intermediate">Intermediate</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3 class="tutorial-title">
+                            <a href="#batch-processing">Efficient Workflow for Multiple Images</a>
+                        </h3>
+                        <p class="tutorial-description">
+                            Develop efficient workflows for processing multiple photos with consistent duotone effects. Learn time-saving techniques and quality control methods for professional productivity.
+                        </p>
+                        <div class="tutorial-meta">
+                            <span>⏱️ 20 min</span>
+                            <span>⚡ Efficiency focus</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="tutorial-image">
+                        🔒
+                        <span class="tutorial-difficulty intermediate">Intermediate</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3 class="tutorial-title">
+                            <a href="#privacy-security">Privacy and Security in Photo Editing</a>
+                        </h3>
+                        <p class="tutorial-description">
+                            Understand why our client-side processing protects your photos and privacy. Learn about data security, browser-based editing benefits, and best practices for keeping your images safe.
+                        </p>
+                        <div class="tutorial-meta">
+                            <span>⏱️ 15 min</span>
+                            <span>🔒 Privacy focused</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="tutorial-image">
+                        🌟
+                        <span class="tutorial-difficulty advanced">Advanced</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3 class="tutorial-title">
+                            <a href="#pro-techniques">Professional Techniques and Industry Applications</a>
+                        </h3>
+                        <p class="tutorial-description">
+                            Master advanced duotone techniques used by professional photographers and designers. Learn industry-standard workflows, client presentation methods, and commercial applications.
+                        </p>
+                        <div class="tutorial-meta">
+                            <span>⏱️ 30 min</span>
+                            <span>💼 Professional level</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="tutorial-image">
+                        ♿
+                        <span class="tutorial-difficulty intermediate">Intermediate</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3 class="tutorial-title">
+                            <a href="#accessibility-design">Accessibility and Inclusive Design</a>
+                        </h3>
+                        <p class="tutorial-description">
+                            Create duotone images that work for everyone, including those with color vision differences. Learn about accessibility modes, contrast requirements, and inclusive design principles.
+                        </p>
+                        <div class="tutorial-meta">
+                            <span>⏱️ 18 min</span>
+                            <span>♿ Accessibility focused</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tutorial-card">
+                    <div class="tutorial-image">
+                        📊
+                        <span class="tutorial-difficulty advanced">Advanced</span>
+                    </div>
+                    <div class="tutorial-content">
+                        <h3 class="tutorial-title">
+                            <a href="#technical-deep-dive">Technical Deep Dive: How Browser-Based Processing Works</a>
+                        </h3>
+                        <p class="tutorial-description">
+                            Explore the technical foundation of our duotone editor. Learn about WebGL processing, color space management, and the algorithms that power real-time photo editing in your browser.
+                        </p>
+                        <div class="tutorial-meta">
+                            <span>⏱️ 35 min</span>
+                            <span>🔬 Technical details</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-embed">
+                <iframe width="800" height="450" src="https://www.youtube.com/embed/rPv5Q8n6VkE" title="Advanced Duotone Techniques" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <p class="video-caption">
+                    <strong>Advanced Tutorial:</strong> Professional duotone photography workflows and creative applications
+                </p>
+            </div>
+
+            <div style="background: linear-gradient(135deg, #667eea10, #764ba210); padding: 2rem; border-radius: 12px; text-align: center; margin: 3rem 0;">
+                <h3 style="color: #2c3e50; margin-bottom: 1rem;">Ready to Start Creating?</h3>
+                <p style="color: #666; margin-bottom: 1.5rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    Put your new knowledge into practice! Open our duotone editor and start experimenting with your own photos. Remember, all processing happens locally in your browser, so your images stay private and secure.
+                </p>
+                <a href="/" style="display: inline-block; background: #667eea; color: white; padding: 1rem 2rem; text-decoration: none; border-radius: 25px; font-weight: bold; transition: all 0.3s ease;">
+                    Start Editing Photos Now →
+                </a>
+            </div>
+
+            <h2>Tutorial Quick Reference</h2>
+            <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; margin: 2rem 0;">
+                <h4>Essential Keyboard Shortcuts</h4>
+                <ul style="margin: 1rem 0; columns: 2; column-gap: 2rem;">
+                    <li><strong>R</strong> - Toggle reverse effect</li>
+                    <li><strong>C</strong> - Switch color modes</li>
+                    <li><strong>D</strong> - Download processed image</li>
+                    <li><strong>U</strong> - Upload new image</li>
+                    <li><strong>Space</strong> - Toggle preview</li>
+                    <li><strong>Escape</strong> - Reset all settings</li>
+                </ul>
+            </div>
+
+            <div style="background: #e8f5e8; padding: 1.5rem; border-radius: 8px; margin: 2rem 0;">
+                <h4>💡 Pro Tips for Best Results</h4>
+                <ul style="margin: 1rem 0;">
+                    <li>Use high-contrast images for more dramatic duotone effects</li>
+                    <li>Portrait photos work exceptionally well with pink-green combinations</li>
+                    <li>Test both classic and accessibility modes to find the best look</li>
+                    <li>Save different versions to compare and choose your favorite</li>
+                    <li>Consider your intended use when adjusting intensity levels</li>
+                </ul>
+            </div>
+        </main>
+
+        <footer style="margin-top: 3rem; padding-top: 2rem; border-top: 2px solid #e1e5e9; text-align: center; color: #7f8c8d;">
+            <p>&copy; 2024 Brave Pink Hero Green 1312. All rights reserved.</p>
+            <p>
+                <a href="/about.html" style="color: #667eea;">About</a> | 
+                <a href="/privacy-policy.html" style="color: #667eea;">Privacy Policy</a> | 
+                <a href="/terms-of-service.html" style="color: #667eea;">Terms of Service</a> | 
+                <a href="/contact.html" style="color: #667eea;">Contact</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>

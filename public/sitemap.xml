@@ -30,4 +30,34 @@
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
+    <url>
+        <loc>https://bravepinkgenerator.org/blog.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bravepinkgenerator.org/tutorials.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://bravepinkgenerator.org/blog/complete-guide-duotone-photography.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://bravepinkgenerator.org/blog/privacy-first-photo-editing.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://bravepinkgenerator.org/blog/color-theory-pink-green-harmony.html</loc>
+        <lastmod>2024-12-03</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
 </urlset>
