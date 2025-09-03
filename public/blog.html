@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography & Design Blog - Brave Pink Hero Green 1312</title>
+    <meta name="description" content="Discover photography tips, duotone techniques, design insights, and the latest in privacy-focused photo editing technology. Expert advice for creative professionals.">
+    <meta name="keywords" content="photography blog, duotone techniques, photo editing tips, design tutorials, privacy photo tools, creative photography">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Photography & Design Blog - Brave Pink Hero Green 1312">
+    <meta property="og:description" content="Expert tips, techniques, and insights for photographers and designers">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bravepinkgenerator.org/blog.html">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Photography & Design Blog">
+    <meta name="twitter:description" content="Expert photography and design insights">
+    
+    <link rel="canonical" href="https://bravepinkgenerator.org/blog.html">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            background: white;
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid #e1e5e9;
+        }
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #ff6b9d, #4ecdc4);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+        .nav {
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .nav a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+        .nav a:hover, .nav a.active {
+            background: #667eea;
+            color: white;
+        }
+        h1 { color: #2c3e50; font-size: 2.5rem; margin-bottom: 1rem; text-align: center; }
+        h2 { color: #34495e; font-size: 1.5rem; margin: 2rem 0 1rem; border-left: 4px solid #ff6b9d; padding-left: 1rem; }
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .blog-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e1e5e9;
+        }
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+        .blog-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #ff6b9d20, #4ecdc420);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: #666;
+        }
+        .blog-content {
+            padding: 1.5rem;
+        }
+        .blog-category {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 0.25rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+        .blog-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+            color: #2c3e50;
+        }
+        .blog-title a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .blog-title a:hover {
+            color: #667eea;
+        }
+        .blog-excerpt {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        .blog-meta {
+            display: flex;
+            justify-content: between;
+            align-items: center;
+            font-size: 0.85rem;
+            color: #999;
+            border-top: 1px solid #f1f1f1;
+            padding-top: 1rem;
+        }
+        .featured-post {
+            grid-column: 1 / -1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            background: linear-gradient(135deg, #667eea10, #764ba210);
+            border: 2px solid #667eea20;
+        }
+        .featured-post .blog-image {
+            height: 300px;
+            background: linear-gradient(135deg, #ff6b9d30, #4ecdc430);
+        }
+        .categories {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+            justify-content: center;
+        }
+        .category-filter {
+            padding: 0.5rem 1rem;
+            background: #f8f9fa;
+            border: 2px solid #e1e5e9;
+            border-radius: 25px;
+            text-decoration: none;
+            color: #666;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+        .category-filter:hover, .category-filter.active {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+        .search-box {
+            max-width: 400px;
+            margin: 0 auto 2rem;
+            position: relative;
+        }
+        .search-box input {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 2px solid #e1e5e9;
+            border-radius: 25px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+        .search-box input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            margin: 3rem 0;
+        }
+        .pagination a {
+            padding: 0.5rem 1rem;
+            border: 1px solid #e1e5e9;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #666;
+            transition: all 0.3s ease;
+        }
+        .pagination a:hover, .pagination a.active {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+        @media (max-width: 768px) {
+            .container { margin: 1rem; padding: 1rem; }
+            .logo { font-size: 1.5rem; }
+            h1 { font-size: 2rem; }
+            .nav a { margin: 0.5rem; display: inline-block; }
+            .blog-grid { grid-template-columns: 1fr; }
+            .featured-post { grid-template-columns: 1fr; }
+            .featured-post .blog-image { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">Brave Pink Hero Green 1312</div>
+        </div>
+        
+        <nav class="nav">
+            <a href="/">Home</a>
+            <a href="/about.html">About</a>
+            <a href="/blog.html" class="active">Blog</a>
+            <a href="/privacy-policy.html">Privacy Policy</a>
+            <a href="/terms-of-service.html">Terms</a>
+            <a href="/contact.html">Contact</a>
+        </nav>
+
+        <main>
+            <h1>Photography & Design Blog</h1>
+            
+            <p style="text-align: center; font-size: 1.1rem; margin-bottom: 2rem; color: #666; max-width: 800px; margin: 0 auto 2rem;">
+                Discover expert tips, techniques, and insights for photographers and designers. From duotone photography to privacy-focused editing tools, we share the knowledge you need to elevate your creative work.
+            </p>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search articles..." onkeyup="filterPosts(this.value)">
+            </div>
+
+            <div class="categories">
+                <a href="#" class="category-filter active" onclick="filterByCategory('all')">All Posts</a>
+                <a href="#" class="category-filter" onclick="filterByCategory('photography')">Photography</a>
+                <a href="#" class="category-filter" onclick="filterByCategory('design')">Design</a>
+                <a href="#" class="category-filter" onclick="filterByCategory('technology')">Technology</a>
+                <a href="#" class="category-filter" onclick="filterByCategory('tutorials')">Tutorials</a>
+                <a href="#" class="category-filter" onclick="filterByCategory('privacy')">Privacy</a>
+            </div>
+
+            <div class="blog-grid">
+                <!-- Featured Post -->
+                <article class="blog-card featured-post" data-category="photography">
+                    <div class="blog-image">📸</div>
+                    <div class="blog-content">
+                        <span class="blog-category">Photography</span>
+                        <h2 class="blog-title">
+                            <a href="/blog/complete-guide-duotone-photography.html">The Complete Guide to Duotone Photography: From History to Modern Techniques</a>
+                        </h2>
+                        <p class="blog-excerpt">
+                            Explore the fascinating world of duotone photography, from its origins in traditional darkroom techniques to modern digital applications. This comprehensive guide covers everything you need to know about creating striking duotone images, including color theory, composition tips, and technical considerations for both beginners and advanced photographers.
+                        </p>
+                        <div class="blog-meta">
+                            <span>December 1, 2024</span>
+                            <span>12 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Regular Posts -->
+                <article class="blog-card" data-category="privacy">
+                    <div class="blog-image">🔒</div>
+                    <div class="blog-content">
+                        <span class="blog-category">Privacy</span>
+                        <h3 class="blog-title">
+                            <a href="/blog/privacy-first-photo-editing.html">Privacy-First Photo Editing: Why Your Data Security Matters</a>
+                        </h3>
+                        <p class="blog-excerpt">
+                            In an era of increasing digital surveillance and data breaches, client-side photo processing offers a secure alternative. Learn about the importance of keeping your photos private and how browser-based editing protects your personal data.
+                        </p>
+                        <div class="blog-meta">
+                            <span>November 28, 2024</span>
+                            <span>8 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="design">
+                    <div class="blog-image">🎨</div>
+                    <div class="blog-content">
+                        <span class="blog-category">Design</span>
+                        <h3 class="blog-title">
+                            <a href="/blog/color-theory-pink-green-harmony.html">Color Theory in Digital Art: Understanding Pink and Green Harmony</a>
+                        </h3>
+                        <p class="blog-excerpt">
+                            Discover the psychology and science behind complementary colors. This deep dive into color theory explains why pink and green create such compelling visual harmony and how to use this knowledge in your creative projects.
+                        </p>
+                        <div class="blog-meta">
+                            <span>November 25, 2024</span>
+                            <span>9 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="tutorials">
+                    <div class="blog-image">📱</div>
+                    <div class="blog-content">
+                        <span class="blog-category">Tutorials</span>
+                        <h3 class="blog-title">
+                            <a href="/blog/mobile-photography-professional-results.html">Mobile Photography Mastery: Creating Professional Results with Your Smartphone</a>
+                        </h3>
+                        <p class="blog-excerpt">
+                            Transform your smartphone into a powerful creative tool. Learn professional techniques for composition, lighting, and editing that will elevate your mobile photography to the next level.
+                        </p>
+                        <div class="blog-meta">
+                            <span>November 22, 2024</span>
+                            <span>10 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="technology">
+                    <div class="blog-image">⚡</div>
+                    <div class="blog-content">
+                        <span class="blog-category">Technology</span>
+                        <h3 class="blog-title">
+                            <a href="/blog/webgl-browser-image-processing.html">The Future of Browser-Based Image Processing: WebGL and Real-Time Effects</a>
+                        </h3>
+                        <p class="blog-excerpt">
+                            Explore the cutting-edge technology behind modern browser-based photo editors. Learn how WebGL shaders and GPU acceleration enable real-time image processing without compromising privacy.
+                        </p>
+                        <div class="blog-meta">
+                            <span>November 19, 2024</span>
+                            <span>7 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="photography">
+                    <div class="blog-image">🌈</div>
+                    <div class="blog-content">
+                        <span class="blog-category">Photography</span>
+                        <h3 class="blog-title">
+                            <a href="/blog/accessibility-photography-design.html">Creating Accessible Visual Content: Photography and Design for All</a>
+                        </h3>
+                        <p class="blog-excerpt">
+                            Learn how to create visual content that's accessible to everyone, including those with color vision differences. Discover techniques for improving contrast, choosing accessible color palettes, and inclusive design principles.
+                        </p>
+                        <div class="blog-meta">
+                            <span>November 16, 2024</span>
+                            <span>6 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="design">
+                    <div class="blog-image">✨</div>
+                    <div class="blog-content">
+                        <span class="blog-category">Design</span>
+                        <h3 class="blog-title">
+                            <a href="/blog/minimalism-photography-composition.html">The Power of Minimalism in Photography: Less is More</a>
+                        </h3>
+                        <p class="blog-excerpt">
+                            Explore minimalist photography principles and how simplicity can create more impactful images. Learn composition techniques, color reduction strategies, and the art of negative space.
+                        </p>
+                        <div class="blog-meta">
+                            <span>November 13, 2024</span>
+                            <span>8 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="tutorials">
+                    <div class="blog-image">🎯</div>
+                    <div class="blog-content">
+                        <span class="blog-category">Tutorials</span>
+                        <h3 class="blog-title">
+                            <a href="/blog/social-media-visual-consistency.html">Creating Visual Consistency Across Social Media Platforms</a>
+                        </h3>
+                        <p class="blog-excerpt">
+                            Build a cohesive brand presence across Instagram, Twitter, and other platforms. Learn about color consistency, template creation, and maintaining visual identity in your social media content.
+                        </p>
+                        <div class="blog-meta">
+                            <span>November 10, 2024</span>
+                            <span>7 min read</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="technology">
+                    <div class="blog-image">🚀</div>
+                    <div class="blog-content">
+                        <span class="blog-category">Technology</span>
+                        <h3 class="blog-title">
+                            <a href="/blog/evolution-digital-photo-editing.html">The Evolution of Digital Photo Editing: From Darkroom to Browser</a>
+                        </h3>
+                        <p class="blog-excerpt">
+                            Trace the fascinating journey of photo editing technology, from traditional darkroom techniques to powerful browser-based tools. Understand how far we've come and where we're heading.
+                        </p>
+                        <div class="blog-meta">
+                            <span>November 7, 2024</span>
+                            <span>9 min read</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="pagination">
+                <a href="#">&larr; Previous</a>
+                <a href="#" class="active">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+                <a href="#">Next &rarr;</a>
+            </div>
+
+            <div style="background: linear-gradient(135deg, #667eea10, #764ba210); padding: 2rem; border-radius: 12px; text-align: center; margin: 3rem 0;">
+                <h3 style="color: #2c3e50; margin-bottom: 1rem;">Stay Updated</h3>
+                <p style="color: #666; margin-bottom: 1.5rem;">
+                    Get the latest photography tips, design insights, and privacy-focused editing techniques delivered to your inbox.
+                </p>
+                <div style="max-width: 400px; margin: 0 auto; display: flex; gap: 0.5rem;">
+                    <input type="email" placeholder="Enter your email" style="flex: 1; padding: 0.8rem; border: 2px solid #e1e5e9; border-radius: 8px;">
+                    <button style="background: #667eea; color: white; border: none; padding: 0.8rem 1.5rem; border-radius: 8px; cursor: pointer;">Subscribe</button>
+                </div>
+            </div>
+        </main>
+
+        <footer style="margin-top: 3rem; padding-top: 2rem; border-top: 2px solid #e1e5e9; text-align: center; color: #7f8c8d;">
+            <p>&copy; 2024 Brave Pink Hero Green 1312. All rights reserved.</p>
+            <p>
+                <a href="/about.html" style="color: #667eea;">About</a> | 
+                <a href="/privacy-policy.html" style="color: #667eea;">Privacy Policy</a> | 
+                <a href="/terms-of-service.html" style="color: #667eea;">Terms of Service</a> | 
+                <a href="/contact.html" style="color: #667eea;">Contact</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        function filterByCategory(category) {
+            const posts = document.querySelectorAll('.blog-card');
+            const filters = document.querySelectorAll('.category-filter');
+            
+            // Update active filter
+            filters.forEach(filter => filter.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // Show/hide posts
+            posts.forEach(post => {
+                if (category === 'all' || post.dataset.category === category) {
+                    post.style.display = 'block';
+                } else {
+                    post.style.display = 'none';
+                }
+            });
+        }
+
+        function filterPosts(searchTerm) {
+            const posts = document.querySelectorAll('.blog-card');
+            const term = searchTerm.toLowerCase();
+            
+            posts.forEach(post => {
+                const title = post.querySelector('.blog-title').textContent.toLowerCase();
+                const excerpt = post.querySelector('.blog-excerpt').textContent.toLowerCase();
+                
+                if (title.includes(term) || excerpt.includes(term)) {
+                    post.style.display = 'block';
+                } else {
+                    post.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

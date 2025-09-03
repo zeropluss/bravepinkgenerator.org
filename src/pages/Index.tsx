@@ -7,6 +7,10 @@ import { ActionsBar } from "@/components/ActionsBar";
 import { ReverseToggle } from "@/components/ReverseToggle";
 import { ColorToggle } from "@/components/ColorToggle";
 import { Card } from "@/components/ui/card";
+import Navigation from "@/components/Navigation";
+import FeaturesSection from "@/components/FeaturesSection";
+import HowItWorksSection from "@/components/HowItWorksSection";
+import BlogSection from "@/components/BlogSection";
 
 interface ProcessedImage {
   url: string;
@@ -95,23 +99,41 @@ const Index = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gradient-surface pb-safe">
+    <div className="min-h-screen bg-gradient-surface">
+      <Navigation />
+      
       <div className="container mx-auto px-4 py-4 sm:py-8 max-w-4xl">
-        {/* Header */}
-        <header className="text-center mb-6 sm:mb-12">
+        {/* Hero Section */}
+        <section className="text-center mb-6 sm:mb-12 py-8">
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-bold bg-gradient-duotone bg-clip-text text-transparent mb-2 sm:mb-4">
             Brave Pink Hero Green 1312
           </h1>
-          <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto px-2">
-            Pink × Green duotone. Local & private.
+          <p className="text-base sm:text-xl text-muted-foreground max-w-3xl mx-auto px-2 mb-4">
+            Transform your photos with stunning pink and green duotone effects. 
+            <span className="font-semibold"> 100% privacy-focused</span> – all processing happens in your browser.
           </p>
-          <p className="text-sm text-muted-foreground mt-2 px-2">
-            Transform your photos with beautiful duotone effects. All processing happens in your browser.
+          <div className="flex flex-wrap justify-center gap-4 mb-6">
+            <div className="flex items-center text-sm text-muted-foreground">
+              <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
+              Privacy Protected
+            </div>
+            <div className="flex items-center text-sm text-muted-foreground">
+              <span className="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
+              Professional Quality
+            </div>
+            <div className="flex items-center text-sm text-muted-foreground">
+              <span className="w-2 h-2 bg-purple-500 rounded-full mr-2"></span>
+              Mobile Friendly
+            </div>
+            <div className="flex items-center text-sm text-muted-foreground">
+              <span className="w-2 h-2 bg-orange-500 rounded-full mr-2"></span>
+              Completely Free
+            </div>
+          </div>
+          <p className="text-sm text-muted-foreground mt-1 px-2 max-w-2xl mx-auto">
+            Color-blind friendly with accessibility options. No registration required – start editing immediately.
           </p>
-          <p className="text-sm text-muted-foreground mt-1 px-2">
-            Now color-blind friendly — switch to classic if you prefer the original look.
-          </p>
-        </header>
+        </section>
 
         {/* Main content */}
         <main className="space-y-4 sm:space-y-8 pb-20 sm:pb-8">
@@ -166,22 +188,63 @@ const Index = () => {
             </>
           )}
         </main>
+      </div>
 
+      {/* Additional Content Sections */}
+      {!originalFile && !processedImage && (
+        <>
+          <FeaturesSection />
+          <HowItWorksSection />
+          <BlogSection />
+        </>
+      )}
+
+      <div className="container mx-auto px-4">
         {/* Footer */}
         <footer className="text-center mt-8 sm:mt-16 pt-8 border-t border-border px-2">
-          <p className="text-sm text-muted-foreground">
-            All processing happens locally in your browser. Your photos never leave your device.
-          </p>
-          <p className="text-xs text-muted-foreground/70 mt-2">
-            developed by <a 
-              href="https://instagram.com/marjono__" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-primary hover:text-primary/80 transition-colors underline"
-            >
-              marjono
-            </a>
-          </p>
+          <div className="grid md:grid-cols-3 gap-8 mb-8">
+            <div>
+              <h3 className="font-semibold mb-4">Brave Pink Hero Green 1312</h3>
+              <p className="text-sm text-muted-foreground">
+                Privacy-first duotone photo editor. Transform your images with beautiful pink and green effects.
+              </p>
+            </div>
+            <div>
+              <h4 className="font-semibold mb-4">Quick Links</h4>
+              <div className="space-y-2 text-sm">
+                <div><a href="/about.html" className="text-muted-foreground hover:text-primary transition-colors">About Us</a></div>
+                <div><a href="/contact.html" className="text-muted-foreground hover:text-primary transition-colors">Contact</a></div>
+                <div><a href="/privacy-policy.html" className="text-muted-foreground hover:text-primary transition-colors">Privacy Policy</a></div>
+                <div><a href="/terms-of-service.html" className="text-muted-foreground hover:text-primary transition-colors">Terms of Service</a></div>
+              </div>
+            </div>
+            <div>
+              <h4 className="font-semibold mb-4">Features</h4>
+              <div className="space-y-2 text-sm text-muted-foreground">
+                <div>✓ 100% Privacy Protected</div>
+                <div>✓ Real-time Processing</div>
+                <div>✓ Mobile Optimized</div>
+                <div>✓ Accessibility Focused</div>
+              </div>
+            </div>
+          </div>
+          
+          <div className="border-t border-border pt-8">
+            <p className="text-sm text-muted-foreground mb-2">
+              All processing happens locally in your browser. Your photos never leave your device.
+            </p>
+            <p className="text-xs text-muted-foreground/70">
+              &copy; 2024 Brave Pink Hero Green 1312. All rights reserved. | 
+              developed by <a 
+                href="https://instagram.com/marjono__" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-primary hover:text-primary/80 transition-colors underline"
+              >
+                marjono
+              </a>
+            </p>
+          </div>
         </footer>
         
         {/* Mobile spacer to prevent sticky download from covering footer */}

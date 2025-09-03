@@ -1,0 +1,101 @@
+import { Card } from "@/components/ui/card";
+
+interface BlogPost {
+  id: string;
+  title: string;
+  excerpt: string;
+  date: string;
+  readTime: string;
+  category: string;
+}
+
+const blogPosts: BlogPost[] = [
+  {
+    id: "1",
+    title: "The Art of Duotone Photography: A Complete Guide",
+    excerpt: "Discover the history and techniques behind duotone photography, from analog darkroom methods to modern digital approaches. Learn how to create striking visual narratives with just two colors.",
+    date: "December 1, 2024",
+    readTime: "8 min read",
+    category: "Photography"
+  },
+  {
+    id: "2",
+    title: "Privacy-First Photo Editing: Why Your Data Matters",
+    excerpt: "In an age of data breaches and privacy concerns, client-side photo processing offers a secure alternative. Explore the technology behind browser-based image editing and why privacy should be your priority.",
+    date: "November 28, 2024",
+    readTime: "6 min read",
+    category: "Technology"
+  },
+  {
+    id: "3",
+    title: "Color Theory in Digital Art: Pink and Green Harmony",
+    excerpt: "Understanding complementary color relationships and how pink and green create visual balance. Learn the psychology of color in digital design and photography.",
+    date: "November 25, 2024",
+    readTime: "7 min read",
+    category: "Design"
+  },
+  {
+    id: "4",
+    title: "Mobile Photography Tips: Creating Professional Results",
+    excerpt: "Transform your smartphone photography with professional techniques. From composition rules to lighting tips, discover how to capture stunning images with your mobile device.",
+    date: "November 22, 2024",
+    readTime: "5 min read",
+    category: "Mobile"
+  }
+];
+
+const BlogSection = () => {
+  return (
+    <section className="py-16 bg-background">
+      <div className="container mx-auto px-4">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl font-bold mb-4">Latest from Our Blog</h2>
+          <p className="text-muted-foreground max-w-2xl mx-auto">
+            Discover photography tips, design insights, and the latest in privacy-focused photo editing technology.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+          {blogPosts.map((post) => (
+            <Card key={post.id} className="p-6 hover:shadow-lg transition-shadow">
+              <div className="mb-3">
+                <span className="inline-block px-2 py-1 text-xs bg-primary/10 text-primary rounded-full">
+                  {post.category}
+                </span>
+              </div>
+              
+              <h3 className="font-semibold mb-2 text-lg leading-tight">
+                <a href={`/blog/${post.id}`} className="hover:text-primary transition-colors">
+                  {post.title}
+                </a>
+              </h3>
+              
+              <p className="text-muted-foreground text-sm mb-4 line-clamp-3">
+                {post.excerpt}
+              </p>
+              
+              <div className="flex items-center justify-between text-xs text-muted-foreground">
+                <span>{post.date}</span>
+                <span>{post.readTime}</span>
+              </div>
+            </Card>
+          ))}
+        </div>
+
+        <div className="text-center">
+          <a 
+            href="/blog" 
+            className="inline-flex items-center px-6 py-3 bg-primary text-primary-foreground rounded-md hover:bg-primary/90 transition-colors"
+          >
+            View All Posts
+            <svg className="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default BlogSection;
