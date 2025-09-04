@@ -11,36 +11,36 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
-    id: "1",
-    title: "The Art of Duotone Photography: A Complete Guide",
-    excerpt: "Discover the history and techniques behind duotone photography, from analog darkroom methods to modern digital approaches. Learn how to create striking visual narratives with just two colors.",
-    date: "December 1, 2024",
-    readTime: "8 min read",
-    category: "Photography"
+    id: "digital-art-color-trends-2025",
+    title: "Digital Art Color Trends 2025: Pink-Green Aesthetics and Beyond",
+    excerpt: "Explore the revolutionary color trends transforming digital art in 2025. From pink-green duotone harmonies to sustainable design palettes and AI-powered color generation.",
+    date: "December 4, 2024",
+    readTime: "14 min read",
+    category: "Digital Art"
   },
   {
-    id: "2",
-    title: "Privacy-First Photo Editing: Why Your Data Matters",
-    excerpt: "In an age of data breaches and privacy concerns, client-side photo processing offers a secure alternative. Explore the technology behind browser-based image editing and why privacy should be your priority.",
-    date: "November 28, 2024",
-    readTime: "6 min read",
-    category: "Technology"
+    id: "mastering-mobile-duotone-photography",
+    title: "Mastering Mobile Duotone Photography: Professional Tips",
+    excerpt: "Master mobile duotone photography with professional techniques. Learn composition, lighting, and editing tips to create stunning pink-green duotone effects with your smartphone.",
+    date: "December 4, 2024",
+    readTime: "12 min read",
+    category: "Mobile Photography"
   },
   {
-    id: "3",
+    id: "color-theory-pink-green-harmony",
     title: "Color Theory in Digital Art: Pink and Green Harmony",
     excerpt: "Understanding complementary color relationships and how pink and green create visual balance. Learn the psychology of color in digital design and photography.",
     date: "November 25, 2024",
-    readTime: "7 min read",
+    readTime: "9 min read",
     category: "Design"
   },
   {
-    id: "4",
-    title: "Mobile Photography Tips: Creating Professional Results",
-    excerpt: "Transform your smartphone photography with professional techniques. From composition rules to lighting tips, discover how to capture stunning images with your mobile device.",
-    date: "November 22, 2024",
-    readTime: "5 min read",
-    category: "Mobile"
+    id: "complete-guide-duotone-photography",
+    title: "The Complete Guide to Duotone Photography Techniques",
+    excerpt: "Discover the history and techniques behind duotone photography, from analog darkroom methods to modern digital approaches. Create striking visual narratives with two colors.",
+    date: "December 3, 2024",
+    readTime: "8 min read",
+    category: "Photography"
   }
 ];
 
@@ -65,7 +65,7 @@ const BlogSection = () => {
               </div>
               
               <h3 className="font-semibold mb-2 text-lg leading-tight">
-                <a href={`/blog/${post.id}`} className="hover:text-primary transition-colors">
+                <a href={`/blog/${post.id}.html`} className="hover:text-primary transition-colors">
                   {post.title}
                 </a>
               </h3>
