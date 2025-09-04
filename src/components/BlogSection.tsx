@@ -11,6 +11,14 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+    id: "creative-photo-effects-tutorials",
+    title: "Creative Photo Effects Tutorials: Advanced Editing Techniques",
+    excerpt: "Master advanced photo effects and creative editing techniques. Step-by-step tutorials for filters, overlays, textures, and artistic transformations using modern editing tools.",
+    date: "December 4, 2024",
+    readTime: "15 min read",
+    category: "Tutorials"
+  },
+  {
     id: "digital-art-color-trends-2025",
     title: "Digital Art Color Trends 2025: Pink-Green Aesthetics and Beyond",
     excerpt: "Explore the revolutionary color trends transforming digital art in 2025. From pink-green duotone harmonies to sustainable design palettes and AI-powered color generation.",
@@ -25,14 +33,6 @@ const blogPosts: BlogPost[] = [
     date: "December 4, 2024",
     readTime: "12 min read",
     category: "Mobile Photography"
-  },
-  {
-    id: "color-theory-pink-green-harmony",
-    title: "Color Theory in Digital Art: Pink and Green Harmony",
-    excerpt: "Understanding complementary color relationships and how pink and green create visual balance. Learn the psychology of color in digital design and photography.",
-    date: "November 25, 2024",
-    readTime: "9 min read",
-    category: "Design"
   },
   {
     id: "complete-guide-duotone-photography",
