@@ -255,6 +255,9 @@ const Index = () => {
             CrystalUpscaler
           </a>
         </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
         
         {/* Mobile spacer to prevent sticky download from covering footer */}
